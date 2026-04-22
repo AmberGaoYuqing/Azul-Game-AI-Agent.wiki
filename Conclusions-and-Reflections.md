@@ -13,9 +13,9 @@ Upon pitting the three algorithm's best version against each other, it was found
 
 - **Minimax Agent**: Minimax surpasses both by balancing immediate and future outcomes through lookahead and opponent modeling, making it more effective in handling complex scenarios and achieving consistent long-term success. 
 
-The minimax also perform well on the server test and tournament, on server the agent obtain 35 wins out of total 40 played games and in tournament our agent achieved a rank of 19 out of 181 competitors. 
+The minimax also perform well on the server test and tournament, on server the agent obtain 35 wins out of total 40 played games and in tournament our agent achieved a rank of 19 out of 81 competitors. 
 - On the **server**, the Minimax agent secured **35 wins out of 40 games**, demonstrating its strong performance against diverse opponents.
-- In the **tournament**, our Minimax agent ranked **19th out of 181 competitors**, proving its competitiveness among a large pool of AI agents.
+- In the **tournament**, our Minimax agent ranked **19th out of 81 competitors**, proving its competitiveness among a large pool of AI agents.
 
 
 There is still room for improvement for all algorithm including the final minimax version we used to compete with other teams. But at the end, our team's progress demonstrates our ability to develop competitive AI agents for Azul that can outperform majority of opponents, showcasing a clear understanding of strategic planning, heuristic refinement, and efficient decision-making in a complex game environment.
